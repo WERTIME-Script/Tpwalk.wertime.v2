@@ -1,0 +1,6 @@
+local s = "aHR0cHM6Ly9yYXcuZ2l0aHVidXNlcmNvbnRlbnQuY29tL1dFUlRJTUUvTm9ibC9tYWluL1dhbGsuYW50aQ=="
+
+local decode = (syn and syn.crypt and syn.crypt.base64.decode)
+            or (crypt and crypt.base64 and crypt.base64.decode)
+
+loadstring(decode(s))()
